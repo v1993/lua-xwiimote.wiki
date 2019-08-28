@@ -88,11 +88,11 @@ Return:
 ## `iface:poll()`/`iface:dispatch()`
 * C function: [`xwii_iface_dispatch`](https://dvdhrm.github.io/xwiimote/api/group__device.html#gaadebbb6a2f7f9b579552f04ec7e06ae9)
 
-Read (event)(Events) if one is ready. Both names correspond to the same function and there's absolutely no difference between them (unlike C ones where `poll` is deprecated for good reasons).
+Read [event](Events) if one is ready. Both names correspond to the same function and there's absolutely no difference between them (unlike C ones where `poll` is deprecated for good reasons).
 
 Return:
 
-* (event)(Events) if one was successfully read and parsed.
+* [event](Events) if one was successfully read and parsed.
 * `true` if event was received but failed to parse.
 * `nil`  if no events are ready at the moment (`-EAGAIN` was returned).
 * `nil` and string error message on error
