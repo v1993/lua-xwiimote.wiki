@@ -2,11 +2,6 @@
 
 Monitor object allow you to enumerate WiiRemotes connected to the system. It basically maps `xwii_monitor` functional adapted for Lua usage.
 
-Examples:
-
-* [`enumerate.lua`](https://github.com/v1993/lua-xwiimote/blob/master/examples/enumerate.lua) -- simple demo that prints all connected wiimotes twice and exits
-* [`monitor.lua`](https://github.com/v1993/lua-xwiimote/blob/master/examples/monitor.lua) -- more complicated demo that first prints all connected wiimotes and then keeps printing newly connected ones
-
 ## `wii.monitor([poll, direct])`
 * C function: [`xwii_monitor_new`](https://dvdhrm.github.io/xwiimote/api/group__monitor.html#ga39cc6669cc889f479fcaecb0785203ed)
 
