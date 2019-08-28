@@ -1,6 +1,6 @@
 # Monitor
 
-Monitor object allow you to enumerate WiiRemotes connected to the system. It basically maps `xwii_monitor` functional adapted for Lua usage.
+Monitor object allow you to enumerate WiiRemotes connected to the system. It basically maps [`xwii_monitor`](https://dvdhrm.github.io/xwiimote/api/group__monitor.html) functional adapted for Lua usage.
 
 ## `wii.monitor([poll, direct])`
 * C function: [`xwii_monitor_new`](https://dvdhrm.github.io/xwiimote/api/group__monitor.html#ga39cc6669cc889f479fcaecb0785203ed)
