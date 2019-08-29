@@ -19,6 +19,8 @@ This event is fired when one of buttons on WiiMote change its state.
 
 Data from WiiMote built-in accelerometer, describing its (surprise!) acceleration.
 
+My tests show range (-410; 410];
+
 | Key | Meaning |
 | --- | ------- |
 |`accel`| Table with integers `x`/`y`/`z` with corresponding meanings |
@@ -30,8 +32,8 @@ Data from WiiRemote IR camera. _Please note that in order to workaround https://
 
 In my experience, ranges are the following:
 
-* x -- (0, 1016]
-* y -- (0, 760]
+* x -- (0; 1016]
+* y -- (0; 760]
 
 | Key | Meaning |
 | --- | ------- |
@@ -49,7 +51,9 @@ Weight data from balance board.
 ## Motion plus
 * C constant: [`XWII_EVENT_MOTION_PLUS`](https://dvdhrm.github.io/xwiimote/api/group__events.html#gga8ba95032bfb6f10eded001b9b7cacad2a6d940931e0fdf09ff1fa56baac491a0c)
 
-Motion-Plus gyroscope data, describing rotational speed of the last.
+Motion-Plus gyroscope data, describing rotational speed of the first.
+
+Range is to be questioned, but I think ±335160 is a good guess.
 
 | Key | Meaning |
 | --- | ------- |
