@@ -23,3 +23,5 @@ This page provides a brief description of each example included with this librar
 * [`buttons_demo.lua`/`buttons_demo.glade`](https://github.com/v1993/lua-xwiimote/blob/master/examples/buttons_demo.lua) -- show fancy GTK+ window which display buttons currently pressed on your WiiRemote.
 
 * [`ir_demo.lua`/`area_demo.glade`](https://github.com/v1993/lua-xwiimote/blob/master/examples/ir_demo.lua) -- draw IR sources reported by WiiRemote on the screen with dots (using `GtkDrawingArea`).
+
+* [`movement_demo.lua`/`area_demo.glade`](https://github.com/v1993/lua-xwiimote/blob/master/examples/movement_demo.lua) -- show data reported by accelerometer or MotionPlus as lines like `wiishow` does (using `GtkDrawingArea`). *To use MotionPlus, pass any argument.*
