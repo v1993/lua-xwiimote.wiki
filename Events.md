@@ -11,7 +11,7 @@ Every single event provide timestamp in two versions:
 | Key | Meaning |
 | --- | ------- |
 |`timestamp`| When event was fired. It's fractional number in seconds useful for approximation but not for accurate calculations. |
-| `timestamp_full` | When event was fired. It is table with two integer fields `sec` and `usec` directly mapping source structure. Use it when you need accurate data. |
+| `timestamp_full` | When event was fired. It is table with two integer fields `sec` for seconds and `usec` for _nanoseconds_ (not microseconds!) directly mapping [source `struct timeval`](https://dvdhrm.github.io/xwiimote/api/structxwii__event.html#a54602532ade4658bcaa720fdcfef2a9b). Use it when you need accurate data. |
 
 ## Button
 * C constant: [`XWII_EVENT_KEY`](https://dvdhrm.github.io/xwiimote/api/group__events.html#gga8ba95032bfb6f10eded001b9b7cacad2a24eb74434954fd76e60ff1582f6ec2bf)
